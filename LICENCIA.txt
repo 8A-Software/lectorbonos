@@ -1,0 +1,34 @@
+LICENCIA DE USO GRATUITO
+Lector de Bonos
+© 2026 8A Software
+
+Al usar este programa aceptas estas condiciones.
+
+1. Qué puedes hacer
+Puedes usar el programa gratis, también en tu trabajo, y copiarlo en los computadores que necesites dentro de tu organización. Puedes compartir el enlace oficial de descarga.
+
+2. Qué no puedes hacer sin permiso escrito de 8A Software
+- Entregar, publicar o subir copias del programa a terceros.
+- Venderlo, arrendarlo, cobrar por su uso o incluirlo en otro producto.
+- Modificarlo, descompilarlo o crear programas derivados de él, salvo lo que la ley permita.
+- Quitar o cambiar el nombre 8A Software, el logo o esta licencia, o presentarlo como propio.
+
+3. De quién es el programa
+El programa, su código, su diseño y su logo pertenecen a 8A Software. Esta licencia da permiso de uso; no vende ni traspasa ningún derecho.
+
+4. Tus datos
+Los documentos y los resultados son tuyos. El programa los lee en tu computador y no los envía. Al abrirse consulta en internet si hay una versión nueva, sin mandar datos tuyos ni de tus documentos. Solo si pulsas Enviar informe se manda lo que aparece en esa ventana, y 8A Software puede usarlo para corregir el programa.
+
+5. Revisión y garantía
+La lectura puede tener errores. Una persona debe revisar cada dato antes de usarlo o de pagar. El programa se entrega tal como está, sin garantía, y 8A Software no responde por daños derivados de su uso, hasta donde la ley lo permita.
+
+6. Término
+Si no cumples estas condiciones, pierdes el permiso y debes borrar tus copias.
+
+7. Componentes de terceros
+El programa incluye componentes con sus propias licencias, que se mantienen. Están en LICENCIAS.txt y en Ayuda, Acerca de.
+
+8. Ley aplicable
+Esta licencia se rige por las leyes de Chile.
+
+Versión 1 de la licencia, 27 de diciembre de 2026.
